@@ -3,3 +3,30 @@
 *.sublime-project
 
 *.sublime-workspace
+
+# SITI System - Next.js
+node_modules
+.next
+out
+dist
+build
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database
+database/migrations
+
+# IDE
+.vscode
+.idea
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
